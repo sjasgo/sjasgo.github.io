@@ -1,0 +1,878 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>高清无水印视频网站_4K素材下载平台_免费视频资源站</title>
+<meta name="description" content="高清无水印视频网站提供4K/1080P视频在线观看与素材下载，覆盖短视频、影视混剪、商业片头等资源，支持标签筛选与收藏，画质清晰无遮挡。">
+<meta name="keywords" content="高清无水印视频网站,4K视频素材,无水印视频下载,免费视频资源">
+<meta name="theme-color" content="#0e2a47">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#12557f;
+  --brand-deep:#0e2a47;
+  --brand-light:#e8f1f7;
+  --accent:#f0a020;
+  --accent-soft:#fdf1dc;
+  --ink:#1b2630;
+  --ink-soft:#4a5a68;
+  --line:#dbe4ec;
+  --bg:#f6f9fc;
+  --white:#ffffff;
+  --radius:14px;
+  --shadow:0 8px 28px rgba(14,42,71,.10);
+  --shadow-lg:0 18px 46px rgba(14,42,71,.18);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand);text-decoration:none;}
+a:hover,a:focus{text-decoration:underline;}
+h1,h2,h3{line-height:1.35;margin:0 0 .6em;letter-spacing:.5px;}
+h2{font-size:clamp(1.35rem,2.6vw,1.85rem);}
+h3{font-size:clamp(1.05rem,1.8vw,1.25rem);}
+p{margin:0 0 1em;}
+.container{width:min(1180px,92%);margin:0 auto;}
+
+/* 顶部导航 */
+.hdr{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.hdr-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.75rem 0;}
+.logo{
+  font-size:1.2rem;font-weight:800;color:var(--brand-deep);
+  display:flex;align-items:center;gap:.5rem;letter-spacing:1px;
+}
+.logo .mark{
+  width:34px;height:34px;border-radius:10px;
+  background:linear-gradient(135deg,var(--brand),#2b8cc4);
+  color:#fff;display:grid;place-items:center;font-size:.85rem;font-weight:800;
+  box-shadow:0 4px 12px rgba(18,85,127,.35);
+}
+.nav{display:flex;gap:.35rem;align-items:center;}
+.nav a{
+  padding:.45rem .8rem;border-radius:999px;color:var(--ink-soft);
+  font-size:.95rem;font-weight:600;transition:.2s;
+}
+.nav a:hover,.nav a:focus{background:var(--brand-light);color:var(--brand-deep);text-decoration:none;}
+.nav a.is-current{background:var(--brand);color:#fff;}
+.burger{
+  display:none;background:none;border:1px solid var(--line);border-radius:10px;
+  padding:.4rem .6rem;font-size:1.15rem;color:var(--brand-deep);cursor:pointer;
+}
+.burger:focus{outline:3px solid rgba(18,85,127,.35);}
+
+/* Hero */
+.hero{
+  position:relative;color:#fff;overflow:hidden;
+  background:linear-gradient(155deg,#0b2237 0%,#12557f 55%,#1e7aab 100%);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:radial-gradient(circle at 80% 15%,rgba(240,160,32,.28),transparent 55%),
+             radial-gradient(circle at 12% 90%,rgba(255,255,255,.14),transparent 50%);
+  pointer-events:none;
+}
+.hero-inner{position:relative;z-index:2;padding:clamp(2.4rem,6vw,4.6rem) 0 clamp(2.2rem,5vw,3.6rem);}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1.4rem,4vw,3rem);align-items:center;}
+.hero .eyebrow{
+  display:inline-block;background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.32);
+  padding:.28rem .8rem;border-radius:999px;font-size:.82rem;font-weight:700;letter-spacing:1.5px;margin-bottom:1rem;
+}
+.hero h1{font-size:clamp(1.7rem,4.4vw,2.75rem);margin-bottom:.6em;font-weight:800;}
+.hero h1 span{color:var(--accent);}
+.hero p.lead{font-size:clamp(.98rem,1.7vw,1.1rem);color:rgba(255,255,255,.9);max-width:44ch;}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.4rem;}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;
+  padding:.72rem 1.35rem;border-radius:999px;font-weight:700;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .18s,box-shadow .18s,background .2s;
+}
+.btn:focus-visible{outline:3px solid rgba(240,160,32,.6);outline-offset:2px;}
+.btn-primary{background:var(--accent);color:#3a2400;box-shadow:0 8px 20px rgba(240,160,32,.38);}
+.btn-primary:hover{transform:translateY(-2px);text-decoration:none;}
+.btn-ghost{background:rgba(255,255,255,.12);color:#fff;border-color:rgba(255,255,255,.45);}
+.btn-ghost:hover{background:rgba(255,255,255,.22);text-decoration:none;}
+.hero-card{
+  background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.28);
+  border-radius:18px;padding:1.1rem;backdrop-filter:blur(6px);box-shadow:var(--shadow-lg);
+}
+.hero-card img{border-radius:12px;aspect-ratio:16/10;object-fit:cover;width:100%;}
+.hero-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:.6rem;margin-top:1rem;text-align:center;}
+.hero-stats strong{display:block;font-size:1.15rem;color:var(--accent);}
+.hero-stats span{font-size:.78rem;color:rgba(255,255,255,.82);}
+
+/* 通用区块 */
+.section{padding:clamp(2.4rem,5vw,3.8rem) 0;}
+.section-head{max-width:62ch;margin-bottom:1.8rem;}
+.section-head .kicker{
+  color:var(--brand);font-weight:800;font-size:.82rem;letter-spacing:2px;display:block;margin-bottom:.4rem;
+}
+.section-head p{color:var(--ink-soft);margin-bottom:0;}
+
+/* 亮点卡 */
+.features{display:grid;gap:1.1rem;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));}
+.feat{
+  background:var(--white);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem;transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.feat:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#bfd6e6;}
+.feat .ico{
+  width:42px;height:42px;border-radius:12px;display:grid;place-items:center;
+  background:var(--brand-light);color:var(--brand);font-size:1.15rem;font-weight:800;margin-bottom:.7rem;
+}
+.feat h3{margin-bottom:.35em;font-size:1.05rem;}
+.feat p{color:var(--ink-soft);font-size:.92rem;margin:0;}
+
+/* 筛选 + 视频网格 */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.4rem;}
+.tag{
+  border:1px solid var(--line);background:var(--white);color:var(--ink-soft);
+  padding:.42rem .95rem;border-radius:999px;font-size:.9rem;font-weight:600;cursor:pointer;transition:.2s;
+}
+.tag:hover{border-color:var(--brand);color:var(--brand);}
+.tag[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff;box-shadow:0 6px 16px rgba(18,85,127,.28);}
+.search-box{
+  margin-left:auto;display:flex;align-items:center;gap:.4rem;background:var(--white);
+  border:1px solid var(--line);border-radius:999px;padding:.25rem .35rem .25rem .9rem;
+}
+.search-box input{
+  border:none;outline:none;font-size:.92rem;padding:.35rem 0;width:11rem;background:transparent;color:var(--ink);
+}
+.search-box button{
+  border:none;background:var(--brand);color:#fff;border-radius:999px;padding:.4rem .9rem;font-size:.85rem;font-weight:700;cursor:pointer;
+}
+.search-box button:hover{background:var(--brand-deep);}
+.hint{font-size:.86rem;color:var(--ink-soft);margin:0 0 1rem;}
+.hint b{color:var(--brand);}
+
+.video-grid{display:grid;gap:1.15rem;grid-template-columns:repeat(auto-fill,minmax(255px,1fr));}
+.vcard{
+  background:var(--white);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;transition:transform .22s,box-shadow .22s;
+}
+.vcard:hover{transform:translateY(-6px);box-shadow:var(--shadow);}
+.vcard.is-hidden{display:none;}
+.vthumb{position:relative;aspect-ratio:16/10;overflow:hidden;background:#0e2a47;}
+.vthumb img{width:100%;height:100%;object-fit:cover;transition:transform .5s;}
+.vcard:hover .vthumb img{transform:scale(1.06);}
+.badge{
+  position:absolute;left:.6rem;top:.6rem;background:rgba(14,42,71,.82);color:#fff;
+  font-size:.74rem;font-weight:700;padding:.18rem .55rem;border-radius:6px;letter-spacing:.5px;
+}
+.vbody{padding:.95rem 1rem 1.05rem;display:flex;flex-direction:column;gap:.45rem;flex:1;}
+.vbody h3{font-size:1rem;margin:0;}
+.vbody .meta{font-size:.82rem;color:var(--ink-soft);display:flex;gap:.6rem;flex-wrap:wrap;}
+.vbody p{font-size:.88rem;color:var(--ink-soft);margin:0;flex:1;}
+.vfoot{display:flex;align-items:center;gap:.5rem;margin-top:.3rem;}
+.icon-btn{
+  border:1px solid var(--line);background:var(--white);color:var(--ink-soft);
+  border-radius:999px;padding:.3rem .7rem;font-size:.82rem;font-weight:600;cursor:pointer;
+  display:inline-flex;align-items:center;gap:.28rem;transition:.2s;
+}
+.icon-btn:hover{border-color:var(--brand);color:var(--brand);}
+.icon-btn.liked{background:var(--accent-soft);border-color:var(--accent);color:#8a5a00;}
+.icon-btn.saved{background:var(--brand-light);border-color:var(--brand);color:var(--brand-deep);}
+.icon-btn:focus-visible{outline:3px solid rgba(18,85,127,.3);outline-offset:1px;}
+
+/* 流程 */
+.steps{display:grid;gap:1.1rem;grid-template-columns:repeat(auto-fit,minmax(215px,1fr));counter-reset:step;}
+.step{
+  background:var(--white);border:1px solid var(--line);border-left:4px solid var(--brand);
+  border-radius:12px;padding:1.1rem 1.2rem;
+}
+.step::before{
+  counter-increment:step;content:"0" counter(step);
+  font-size:.8rem;font-weight:800;color:var(--accent);letter-spacing:1px;display:block;margin-bottom:.35rem;
+}
+.step h3{font-size:1rem;margin-bottom:.3em;}
+.step p{font-size:.9rem;color:var(--ink-soft);margin:0;}
+
+/* 双栏图文 */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.4rem,4vw,2.8rem);align-items:center;}
+.split img{border-radius:var(--radius);box-shadow:var(--shadow);}
+.split ul{padding-left:1.1rem;color:var(--ink-soft);font-size:.95rem;}
+.split li{margin-bottom:.45rem;}
+
+/* 资讯列表 */
+.news{display:grid;gap:1rem;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));}
+.news-item{
+  background:var(--white);border:1px solid var(--line);border-radius:var(--radius);padding:1.15rem 1.25rem;
+  transition:border-color .2s,box-shadow .2s;
+}
+.news-item:hover{border-color:#bfd6e6;box-shadow:var(--shadow);}
+.news-item .date{font-size:.8rem;color:var(--brand);font-weight:700;letter-spacing:.5px;}
+.news-item h3{font-size:1.02rem;margin:.35em 0 .4em;}
+.news-item p{font-size:.9rem;color:var(--ink-soft);margin:0;}
+
+/* FAQ */
+.faq{display:grid;gap:.7rem;max-width:850px;}
+details{
+  background:var(--white);border:1px solid var(--line);border-radius:12px;padding:0 1.1rem;
+}
+details[open]{border-color:#bfd6e6;box-shadow:var(--shadow);}
+summary{
+  cursor:pointer;font-weight:700;padding:.95rem 0;list-style:none;
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;font-size:.98rem;
+}
+summary::-webkit-details-marker{display:none;}
+summary::after{content:"+";font-size:1.2rem;color:var(--brand);font-weight:800;line-height:1;}
+details[open] summary::after{content:"−";}
+details p{font-size:.92rem;color:var(--ink-soft);margin:0 0 1rem;}
+
+/* 订阅 / 反馈 */
+.cta-band{
+  background:linear-gradient(135deg,var(--brand-deep),var(--brand));
+  color:#fff;border-radius:20px;padding:clamp(1.6rem,4vw,2.6rem);
+  display:grid;grid-template-columns:1.2fr .8fr;gap:1.4rem;align-items:center;
+  box-shadow:var(--shadow-lg);
+}
+.cta-band h2{color:#fff;}
+.cta-band p{color:rgba(255,255,255,.88);margin-bottom:0;font-size:.95rem;}
+.cta-form{display:flex;flex-wrap:wrap;gap:.6rem;}
+.cta-form input{
+  flex:1;min-width:170px;border:none;border-radius:999px;padding:.7rem 1.1rem;font-size:.92rem;outline:none;
+}
+.cta-form input:focus{box-shadow:0 0 0 3px rgba(240,160,32,.55);}
+.cta-form button{
+  border:none;border-radius:999px;background:var(--accent);color:#3a2400;font-weight:800;
+  padding:.7rem 1.4rem;cursor:pointer;font-size:.92rem;transition:.2s;
+}
+.cta-form button:hover{transform:translateY(-2px);}
+.form-msg{font-size:.85rem;color:#ffe2ad;margin-top:.6rem;min-height:1.2em;}
+
+/* 页脚 */
+.footer{background:#0b1e2f;color:rgba(255,255,255,.72);margin-top:clamp(2rem,5vw,3.4rem);padding:2.6rem 0 1.4rem;}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem;}
+.footer h4{color:#fff;font-size:.95rem;margin:0 0 .8rem;letter-spacing:1px;}
+.footer a{color:rgba(255,255,255,.72);font-size:.9rem;display:block;margin-bottom:.42rem;}
+.footer a:hover{color:var(--accent);}
+.footer .brand-line{color:#fff;font-weight:800;font-size:1.05rem;margin-bottom:.6rem;}
+.footer p{font-size:.88rem;margin:0 0 .6rem;max-width:34ch;}
+.copy{border-top:1px solid rgba(255,255,255,.14);margin-top:1.8rem;padding-top:1.1rem;font-size:.82rem;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;}
+
+/* 回到顶部 + Toast */
+#toTop{
+  position:fixed;right:1rem;bottom:1rem;width:46px;height:46px;border-radius:50%;
+  border:none;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;
+  box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:.25s;z-index:70;
+}
+#toTop.show{opacity:1;pointer-events:auto;}
+#toTop:hover{background:var(--brand-deep);}
+#toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:var(--brand-deep);color:#fff;padding:.65rem 1.2rem;border-radius:999px;
+  font-size:.9rem;font-weight:600;opacity:0;pointer-events:none;transition:.3s;z-index:90;
+  box-shadow:var(--shadow-lg);
+}
+#toast.show{opacity:1;transform:translate(-50%,0);}
+
+/* 响应式 */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;}
+  .hero-card{order:-1;}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+  .cta-band{grid-template-columns:1fr;}
+}
+@media (max-width:768px){
+  .burger{display:block;}
+  .nav{
+    position:absolute;left:0;right:0;top:100%;flex-direction:column;align-items:stretch;
+    background:#fff;border-bottom:1px solid var(--line);padding:.6rem 5%;
+    box-shadow:var(--shadow);display:none;
+  }
+  .nav.open{display:flex;}
+  .nav a{padding:.7rem .9rem;border-radius:10px;}
+  .hdr-inner{position:relative;}
+  .split{grid-template-columns:1fr;}
+  .search-box{margin-left:0;width:100%;}
+  .search-box input{width:100%;}
+  .footer-grid{grid-template-columns:1fr;}
+  .hero-stats strong{font-size:1rem;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;scroll-behavior:auto!important;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="hdr" id="top">
+  <div class="container hdr-inner">
+    <a class="logo" href="#top" aria-label="高清无水印视频网站 首页">
+      <span class="mark">高清</span>高清无水印视频网站
+    </a>
+    <button class="burger" id="burger" aria-label="展开导航菜单" aria-expanded="false" aria-controls="nav">☰</button>
+    <nav class="nav" id="nav" aria-label="主导航">
+      <a href="#top" class="is-current">首页</a>
+      <a href="#feature">平台优势</a>
+      <a href="#gallery">精选片段</a>
+      <a href="#guide">下载指南</a>
+      <a href="#news">行业资讯</a>
+      <a href="#faq">常见问题</a>
+    </nav>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="container hero-inner">
+    <div class="hero-grid">
+      <div>
+        <span class="eyebrow">4K · 1080P · 无遮挡水印</span>
+        <h1>高清无水印视频网站，让每一帧<span>素材都干净可用</span></h1>
+        <p class="lead">专注收录原创授权与免费可商用的高质量影像，覆盖航拍、城市空镜、美食特写、商业片头与短视频混剪，打开即可预览，收藏后一键取得原片。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#gallery">浏览精选片段 →</a>
+          <a class="btn btn-ghost" href="#guide">了解使用规范</a>
+        </div>
+      </div>
+      <div class="hero-card">
+        <img src="https://images.unsplash.com/photo-1492619375914-88005aa9e8fb?auto=format&fit=crop&w=900&q=70" alt="高清无水印视频网站中城市夜景4K素材的画面预览" loading="eager">
+        <div class="hero-stats">
+          <div><strong>24,800+</strong><span>收录片段</span></div>
+          <div><strong>4K/60fps</strong><span>最高规格</span></div>
+          <div><strong>0 水印</strong><span>输出标准</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="feature">
+  <div class="container">
+    <div class="section-head">
+      <span class="kicker">平台优势</span>
+      <h2>为什么创作者选择这个高清无水印视频网站</h2>
+      <p>我们把画质、授权与效率放在同一套流程里：素材从采集到上线均经过分辨率核验与画面清洁度检查，避免二次裁剪带来的画质损失。</p>
+    </div>
+    <div class="features">
+      <article class="feat">
+        <div class="ico">4K</div>
+        <h3>原生分辨率输出</h3>
+        <p>素材保持拍摄时的原始码率，1080P 与 4K 版本并行提供，横屏竖屏均按拍摄方向完整呈现，不做拉伸变形。</p>
+      </article>
+      <article class="feat">
+        <div class="ico">净</div>
+        <h3>画面零文字遮挡</h3>
+        <p>上线前逐条检查角标、Logo 与字幕残留，确保高清无水印视频网站在交付时画面洁净，剪辑时可直接铺满时间线。</p>
+      </article>
+      <article class="feat">
+        <div class="ico">授</div>
+        <h3>授权信息透明</h3>
+        <p>每条素材标明来源与使用范围，商用、个人创作与教学演示三种用途分级说明，减少内容发布前的反复确认成本。</p>
+      </article>
+      <article class="feat">
+        <div class="ico">速</div>
+        <h3>标签检索与收藏</h3>
+        <p>按场景、色调、时长、画幅多维标签筛选，支持关键词即时过滤，挑好的片段收藏在本地列表中方便二次调用。</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="gallery">
+  <div class="container">
+    <div class="section-head">
+      <span class="kicker">精选片段</span>
+      <h2>本周热度最高的高清无水印视频资源</h2>
+      <p>用标签快速筛选场景，或在搜索框输入关键词实时过滤。点击点赞与收藏可查看即时状态变化，选中片段后即可按指南获取原片。</p>
+    </div>
+
+    <div class="filter-bar" role="group" aria-label="素材标签筛选">
+      <button class="tag" data-filter="all" aria-pressed="true">全部</button>
+      <button class="tag" data-filter="城市" aria-pressed="false">城市空镜</button>
+      <button class="tag" data-filter="航拍" aria-pressed="false">航拍</button>
+      <button class="tag" data-filter="美食" aria-pressed="false">美食特写</button>
+      <button class="tag" data-filter="商业" aria-pressed="false">商业片头</button>
+      <button class="tag" data-filter="竖屏" aria-pressed="false">竖屏短视频</button>
+      <div class="search-box">
+        <input type="search" id="search" placeholder="搜索片段标题或场景" aria-label="搜索片段">
+        <button type="button" id="searchBtn">筛选</button>
+      </div>
+    </div>
+    <p class="hint" id="hint">当前显示 <b>8</b> 条片段。</p>
+
+    <div class="video-grid" id="grid">
+
+      <article class="vcard" data-tags="城市 商业" data-title="霓虹雨夜街道延时">
+        <div class="vthumb">
+          <img src="https://images.unsplash.com/photo-1519501025264-65ba15a82390?auto=format&fit=crop&w=640&q=70" alt="霓虹雨夜城市街道延时素材，高清无水印视频网站收录" loading="lazy">
+          <span class="badge">4K · 24fps</span>
+        </div>
+        <div class="vbody">
+          <h3>霓虹雨夜街道延时</h3>
+          <div class="meta"><span>时长 18s</span><span>城市空镜</span><span>横屏</span></div>
+          <p>雨后路面的反光与车流灯轨交织，适合都市主题开场与转场。</p>
+          <div class="vfoot">
+            <button class="icon-btn like" aria-pressed="false"><span class="ico">♥</span><span class="num">128</span></button>
+            <button class="icon-btn save" aria-pressed="false"><span class="ico">★</span><span class="txt">收藏</span></button>
+          </div>
+        </div>
+      </article>
+
+      <article class="vcard" data-tags="航拍 城市" data-title="海岸线日出航拍">
+        <div class="vthumb">
+          <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=640&q=70" alt="海岸线日出航拍影像，可用于高清无水印视频素材下载" loading="lazy">
+          <span class="badge">4K · 30fps</span>
+        </div>
+        <div class="vbody">
+          <h3>海岸线日出航拍</h3>
+          <div class="meta"><span>时长 22s</span><span>自然航拍</span><span>横屏</span></div>
+          <p>低角度掠过礁石与浪花，暖色光带平稳过渡，适合旅行与生态内容。</p>
+          <div class="vfoot">
+            <button class="icon-btn like" aria-pressed="false"><span class="ico">♥</span><span class="num">204</span></button>
+            <button class="icon-btn save" aria-pressed="false"><span class="ico">★</span><span class="txt">收藏</span></button>
+          </div>
+        </div>
+      </article>
+
+      <article class="vcard" data-tags="美食" data-title="咖啡拉花慢镜特写">
+        <div class="vthumb">
+          <img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=640&q=70" alt="咖啡拉花慢镜头特写素材，高清无水印视频网站精选" loading="lazy">
+          <span class="badge">1080P · 120fps</span>
+        </div>
+        <div class="vbody">
+          <h3>咖啡拉花慢镜特写</h3>
+          <div class="meta"><span>时长 12s</span><span>美食特写</span><span>横屏</span></div>
+          <p>奶泡与咖啡液面交融的柔顺质感，适合餐饮品牌与生活方式短片。</p>
+          <div class="vfoot">
+            <button class="icon-btn like" aria-pressed="false"><span class="ico">♥</span><span class="num">96</span></button>
+            <button class="icon-btn save" aria-pressed="false"><span class="ico">★</span><span class="txt">收藏</span></button>
+          </div>
+        </div>
+      </article>
+
+      <article class="vcard" data-tags="商业 城市" data-title="抽象光影几何转场">
+        <div class="vthumb">
+          <img src="https://images.unsplash.com/photo-1550745165-9bc0b252726f?auto=format&fit=crop&w=640&q=70" alt="抽象光影几何转场素材，商业片头用高清无水印视频" loading="lazy">
+          <span class="badge">4K · 60fps</span>
+        </div>
+        <div class="vbody">
+          <h3>抽象光影几何转场</h3>
+          <div class="meta"><span>时长 8s</span><span>商业片头</span><span>横屏</span></div>
+          <p>玻璃折射与光斑移动，配合节奏卡点使用，适合产品发布与活动预告。</p>
+          <div class="vfoot">
+            <button class="icon-btn like" aria-pressed="false"><span class="ico">♥</span><span class="num">151</span></button>
+            <button class="icon-btn save" aria-pressed="false"><span class="ico">★</span><span class="txt">收藏</span></button>
+          </div>
+        </div>
+      </article>
+
+      <article class="vcard" data-tags="竖屏 城市" data-title="地铁站人流竖屏">
+        <div class="vthumb">
+          <img src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=640&q=70" alt="地铁站人流竖屏短视频素材，可下载无水印原片" loading="lazy">
+          <span class="badge">1080P · 竖屏</span>
+        </div>
+        <div class="vbody">
+          <h3>地铁站人流竖屏</h3>
+          <div class="meta"><span>时长 15s</span><span>竖屏短视频</span><span>9:16</span></div>
+          <p>通勤人群的连续流动画面，稳定性好，可叠加城市主题字幕。</p>
+          <div class="vfoot">
+            <button class="icon-btn like" aria-pressed="false"><span class="ico">♥</span><span class="num">73</span></button>
+            <button class="icon-btn save" aria-pressed="false"><span class="ico">★</span><span class="txt">收藏</span></button>
+          </div>
+        </div>
+      </article>
+
+      <article class="vcard" data-tags="航拍 美食" data-title="山谷云雾航拍推进">
+        <div class="vthumb">
+          <img src="https://images.unsplash.com/photo-1472214103451-9374bd1c798e?auto=format&fit=crop&w=640&q=70" alt="山谷云雾航拍推进镜头，高清无水印视频网站免费资源" loading="lazy">
+          <span class="badge">4K · 30fps</span>
+        </div>
+        <div class="vbody">
+          <h3>山谷云雾航拍推进</h3>
+          <div class="meta"><span>时长 20s</span><span>自然航拍</span><span>横屏</span></div>
+          <p>由远及近的云雾层次，光线柔和，可作纪录片片头与自然主题背景。</p>
+          <div class="vfoot">
+            <button class="icon-btn like" aria-pressed="false"><span class="ico">♥</span><span class="num">182</span></button>
+            <button class="icon-btn save" aria-pressed="false"><span class="ico">★</span><span class="txt">收藏</span></button>
+          </div>
+        </div>
+      </article>
+
+      <article class="vcard" data-tags="美食 商业" data-title="食材切配手势特写">
+        <div class="vthumb">
+          <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=640&q=70" alt="食材切配手势特写素材，餐饮内容高清无水印视频" loading="lazy">
+          <span class="badge">1080P · 60fps</span>
+        </div>
+        <div class="vbody">
+          <h3>食材切配手势特写</h3>
+          <div class="meta"><span>时长 14s</span><span>美食特写</span><span>横屏</span></div>
+          <p>近距离呈现刀工与摆盘细节，节奏明快，适合餐饮短视频与教程。</p>
+          <div class="vfoot">
+            <button class="icon-btn like" aria-pressed="false"><span class="ico">♥</span><span class="num">64</span></button>
+            <button class="icon-btn save" aria-pressed="false"><span class="ico">★</span><span class="txt">收藏</span></button>
+          </div>
+        </div>
+      </article>
+
+      <article class="vcard" data-tags="竖屏 航拍 商业" data-title="桥梁车流竖屏俯拍">
+        <div class="vthumb">
+          <img src="https://images.unsplash.com/photo-1449824913935-59a10b8d2000?auto=format&fit=crop&w=640&q=70" alt="桥梁车流竖屏俯拍镜头，高清无水印视频网站热点素材" loading="lazy">
+          <span class="badge">4K · 竖屏</span>
+        </div>
+        <div class="vbody">
+          <h3>桥梁车流竖屏俯拍</h3>
+          <div class="meta"><span>时长 16s</span><span>竖屏短视频</span><span>9:16</span></div>
+          <p>高机位俯拍城市动脉，画面干净，可用于城市宣传与快节奏卡点。</p>
+          <div class="vfoot">
+            <button class="icon-btn like" aria-pressed="false"><span class="ico">♥</span><span class="num">117</span></button>
+            <button class="icon-btn save" aria-pressed="false"><span class="ico">★</span><span class="txt">收藏</span></button>
+          </div>
+        </div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<section class="section" id="guide">
+  <div class="container">
+    <div class="section-head">
+      <span class="kicker">下载指南</span>
+      <h2>四步拿到高清无水印视频原片</h2>
+      <p>流程尽量简短：先筛选、再收藏、后取片，最后按用途核对授权说明，避免重复下载与误用。</p>
+    </div>
+    <div class="steps">
+      <div class="step">
+        <h3>按场景筛选</h3>
+        <p>使用标签或搜索框定位所需画面，先看时长与画幅，再决定是否加入候选列表。</p>
+      </div>
+      <div class="step">
+        <h3>收藏候选片段</h3>
+        <p>点击收藏按钮建立本地清单，状态会即时切换，方便批量对比同一主题的不同镜头。</p>
+      </div>
+      <div class="step">
+        <h3>核对分辨率</h3>
+        <p>确认 4K 或 1080P 版本与帧率是否匹配项目规格，竖屏素材注意 9:16 安全区。</p>
+      </div>
+      <div class="step">
+        <h3>按授权使用</h3>
+        <p>商业稿件选择标注商用的片段，个人创作可选用教学演示类，发布前保留来源说明。</p>
+      </div>
+    </div>
+
+    <div class="split" style="margin-top:2.4rem">
+      <div>
+        <h2>画质与效率，来自细节管控</h2>
+        <p>在高清无水印视频网站的日常运营中，我们更关注素材进入时间线之后的可用性。角标裁切、分辨率虚标、音轨缺失，这些看似细小的问题往往让剪辑返工。平台对上线的每条视频执行统一的检查清单，包括像素尺寸、码率下限、画面完整性与音频可读性。</p>
+        <ul>
+          <li>分辨率与声明的档位一致，不以上采样冒充实拍规格。</li>
+          <li>画面四角无平台标识，字幕层不固化在成片中。</li>
+          <li>横竖两种画幅分别归档，避免自动播放时比例错乱。</li>
+          <li>同类场景按色调与节奏聚类，便于快速匹配剪辑点。</li>
+        </ul>
+      </div>
+      <img src="https://images.unsplash.com/photo-1574717024653-61fd2cf4d44d?auto=format&fit=crop&w=900&q=70" alt="创作者在时间线上整理高清无水印视频素材的工作场景" loading="lazy">
+    </div>
+  </div>
+</section>
+
+<section class="section" id="news">
+  <div class="container">
+    <div class="section-head">
+      <span class="kicker">行业资讯</span>
+      <h2>与高清无水印视频相关的近期动向</h2>
+      <p>素材行业的变化通常体现在设备规格、交付标准与授权方式三个方面，以下记录来自平台每周整理的内容观察。</p>
+    </div>
+    <div class="news">
+      <article class="news-item">
+        <span class="date">2026 年 12 月 18 日</span>
+        <h3>4K 60fps 成为商业片头默认要求</h3>
+        <p>多地广告项目在招标文件中明确要求交付 4K 60 帧素材，推动高清无水印视频网站提升慢镜与转场类内容的码率标准。</p>
+      </article>
+      <article class="news-item">
+        <span class="date">2026 年 12 月 09 日</span>
+        <h3>竖屏素材检索量连续三季上升</h3>
+        <p>短视频创作者对 9:16 构图的空镜需求持续增加，城市人流、桥梁俯拍与海岸线成为收藏量靠前的三类场景。</p>
+      </article>
+      <article class="news-item">
+        <span class="date">2026 年 11 月 27 日</span>
+        <h3>授权说明标准化成为采购关注点</h3>
+        <p>品牌方在选取免费视频资源时更加重视授权边界，明确标注商用与个人用途的素材在合作中的通过率明显更高。</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="faq">
+  <div class="container">
+    <div class="section-head">
+      <span class="kicker">常见问题</span>
+      <h2>关于素材使用与画质的常见疑问</h2>
+      <p>展开查看详细说明，若仍有疑问可通过页面底部入口反馈，我们会按周整理答复。</p>
+    </div>
+    <div class="faq">
+      <details open>
+        <summary>这里的高清无水印视频可以商用吗？</summary>
+        <p>页面中标注“商业片头”“商用”标签的片段可用于品牌宣传、产品发布与活动物料；标注教学或演示用途的内容建议用于个人学习与非公开场景，发布前请以片段标注的范围为准。</p>
+      </details>
+      <details>
+        <summary>下载后画质会压缩吗？</summary>
+        <p>平台按原片码率提供文件，4K 片段保持拍摄规格输出，1080P 片段不做二次压制。若剪辑软件导出时被自动缩放，请在工程设置中手动指定分辨率。</p>
+      </details>
+      <details>
+        <summary>收藏的片段会保存在哪里？</summary>
+        <p>收藏状态保存在当前浏览器的本地记录中，切换设备后不会自动同步。建议在收藏后及时记录片段标题，方便在检索页按名称再次定位。</p>
+      </details>
+      <details>
+        <summary>竖屏素材可以直接用于横屏项目吗？</summary>
+        <p>可以，但需要预留拉伸或留白处理。建议把竖屏素材放在横屏画面的侧栏位置，或配合背景模糊层使用，避免主体被裁切。</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <div class="cta-band">
+      <div>
+        <h2>订阅每周素材更新</h2>
+        <p>填写邮箱即可收到新增场景、画质升级与授权规则变更提醒，我们只在每周固定时间发送一次，不做频繁打扰。</p>
+      </div>
+      <div>
+        <form class="cta-form" id="subForm" novalidate>
+          <input type="email" id="subEmail" placeholder="your@email.com" aria-label="邮箱地址" required>
+          <button type="submit">立即订阅</button>
+        </form>
+        <p class="form-msg" id="subMsg" role="status"></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <div class="brand-line">高清无水印视频网站</div>
+        <p>专注提供高清无水印视频的在线预览与资源检索服务，覆盖城市空镜、自然航拍、美食特写与商业片头等常见创作场景。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <a href="#feature">平台优势</a>
+        <a href="#gallery">精选片段</a>
+        <a href="#guide">下载指南</a>
+        <a href="#faq">常见问题</a>
+      </div>
+      <div>
+        <h4>素材分类</h4>
+        <a href="#gallery">城市空镜</a>
+        <a href="#gallery">航拍影像</a>
+        <a href="#gallery">美食特写</a>
+        <a href="#gallery">竖屏短视频</a>
+      </div>
+      <div>
+        <h4>使用规范</h4>
+        <a href="#guide">授权说明</a>
+        <a href="#guide">画质标准</a>
+        <a href="#news">行业资讯</a>
+        <a href="#top">回到顶部</a>
+      </div>
+    </div>
+    <div class="copy">
+      <span>© 2026 高清无水印视频网站 · 内容仅供创作参考</span>
+      <span>4K 素材 · 1080P 无水印 · 免费视频资源检索</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" aria-label="回到页面顶部">↑</button>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var burger = document.getElementById('burger');
+  var nav = document.getElementById('nav');
+  if(burger && nav){
+    burger.addEventListener('click', function(){
+      var open = nav.classList.toggle('open');
+      burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+    nav.addEventListener('click', function(e){
+      if(e.target.tagName === 'A'){
+        nav.classList.remove('open');
+        burger.setAttribute('aria-expanded','false');
+        Array.prototype.forEach.call(nav.querySelectorAll('a'), function(a){a.classList.remove('is-current');});
+        e.target.classList.add('is-current');
+      }
+    });
+  }
+
+  /* Toast 提示 */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2000);
+  }
+
+  /* 筛选 + 搜索 */
+  var grid = document.getElementById('grid');
+  var cards = Array.prototype.slice.call(grid.querySelectorAll('.vcard'));
+  var tags = Array.prototype.slice.call(document.querySelectorAll('.tag'));
+  var search = document.getElementById('search');
+  var searchBtn = document.getElementById('searchBtn');
+  var hint = document.getElementById('hint');
+  var currentFilter = 'all';
+
+  function applyFilter(){
+    var kw = (search.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var cardTags = card.getAttribute('data-tags') || '';
+      var title = (card.getAttribute('data-title') || '').toLowerCase();
+      var tagOk = currentFilter === 'all' || cardTags.indexOf(currentFilter) !== -1;
+      var kwOk = !kw || title.indexOf(kw) !== -1 || cardTags.indexOf(kw) !== -1;
+      var show = tagOk && kwOk;
+      card.classList.toggle('is-hidden', !show);
+      if(show) visible++;
+    });
+    hint.innerHTML = '当前显示 <b>' + visible + '</b> 条片段' + (kw ? '，关键词：' + kw.replace(/[<>&]/g,'') : '') + '。';
+    if(visible === 0){
+      showToast('没有匹配的片段，换个关键词试试');
+    }
+  }
+
+  tags.forEach(function(t){
+    t.addEventListener('click', function(){
+      tags.forEach(function(x){ x.setAttribute('aria-pressed','false'); });
+      t.setAttribute('aria-pressed','true');
+      currentFilter = t.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+
+  if(search){
+    search.addEventListener('input', function(){
+      clearTimeout(search._t);
+      search._t = setTimeout(applyFilter, 180);
+    });
+    search.addEventListener('keydown', function(e){
+      if(e.key === 'Enter'){ e.preventDefault(); applyFilter(); }
+    });
+  }
+  if(searchBtn){
+    searchBtn.addEventListener('click', function(){
+      applyFilter();
+      showToast('已按关键词更新筛选结果');
+    });
+  }
+
+  /* 点赞与收藏状态切换 */
+  grid.addEventListener('click', function(e){
+    var likeBtn = e.target.closest('.like');
+    if(likeBtn){
+      var pressed = likeBtn.getAttribute('aria-pressed') === 'true';
+      var num = likeBtn.querySelector('.num');
+      var count = parseInt(num.textContent, 10);
+      if(pressed){
+        num.textContent = count - 1;
+        likeBtn.setAttribute('aria-pressed','false');
+        likeBtn.classList.remove('liked');
+      }else{
+        num.textContent = count + 1;
+        likeBtn.setAttribute('aria-pressed','true');
+        likeBtn.classList.add('liked');
+        showToast('已点赞，感谢你的支持');
+      }
+      return;
+    }
+    var saveBtn = e.target.closest('.save');
+    if(saveBtn){
+      var saved = saveBtn.getAttribute('aria-pressed') === 'true';
+      var txt = saveBtn.querySelector('.txt');
+      if(saved){
+        saveBtn.setAttribute('aria-pressed','false');
+        saveBtn.classList.remove('saved');
+        txt.textContent = '收藏';
+        showToast('已取消收藏');
+      }else{
+        saveBtn.setAttribute('aria-pressed','true');
+        saveBtn.classList.add('saved');
+        txt.textContent = '已收藏';
+        showToast('已加入收藏清单');
+      }
+    }
+  });
+
+  /* 订阅表单校验 */
+  var subForm = document.getElementById('subForm');
+  var subEmail = document.getElementById('subEmail');
+  var subMsg = document.getElementById('subMsg');
+  subForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var v = subEmail.value.trim();
+    var re = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+    if(!v){
+      subMsg.textContent = '请先填写邮箱地址。';
+      subEmail.focus();
+      return;
+    }
+    if(!re.test(v)){
+      subMsg.textContent = '邮箱格式似乎不正确，请检查后重试。';
+      subEmail.focus();
+      return;
+    }
+    subMsg.textContent = '订阅成功，下一期更新将发送至 ' + v;
+    showToast('订阅成功');
+    subForm.reset();
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ toTop.classList.add('show'); }
+    else{ toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"高清无水印视频网站",
+  "alternateName":"高清无水印视频素材下载平台",
+  "url":"https://example.com/",
+  "description":"高清无水印视频网站提供4K与1080P视频在线观看及素材下载，覆盖城市空镜、航拍、美食特写与商业片头等场景。",
+  "inLanguage":"zh-CN",
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://example.com/?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Organization",
+  "name":"高清无水印视频网站",
+  "url":"https://example.com/",
+  "logo":"https://example.com/logo.png",
+  "description":"专注高清无水印视频素材检索与在线预览的品牌平台。"
+}
+</script>
+</body>
+</html>
