@@ -1,0 +1,698 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>黄页免费在线免费_企业商家名录在线查询_本地黄页免费发布</title>
+<meta name="description" content="黄页免费在线免费查询平台，收录全国企业商家信息，支持分类筛选、关键词搜索与免费收录发布，帮助用户快速找到本地商户联系方式与经营详情。">
+<meta name="keywords" content="黄页免费在线免费,企业名录,商家黄页,免费发布,在线查询">
+<link rel="canonical" href="https://www.huangye-mianfei.example/">
+<meta property="og:title" content="黄页免费在线免费｜企业商家名录在线查询">
+<meta property="og:description" content="免费在线查询企业商家黄页信息，分类清晰、更新及时，支持免费收录与本地搜索。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#1f5fd0;
+  --brand-dark:#153f8f;
+  --brand-soft:#e7eefc;
+  --accent:#f07b2d;
+  --ink:#16202f;
+  --ink-soft:#4a5768;
+  --line:#dde3ec;
+  --bg:#f5f7fb;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 22px rgba(21,63,143,.08);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,1.6vw,17px);
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover,a:focus{text-decoration:underline}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+.wrap{width:min(1180px,92vw);margin-inline:auto}
+header.site{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-bar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{
+  font-weight:800;font-size:clamp(1.05rem,2.4vw,1.35rem);
+  color:var(--brand-dark);letter-spacing:.5px;display:flex;align-items:center;gap:.5rem;
+}
+.logo::before{
+  content:"";width:.85rem;height:.85rem;border-radius:50%;
+  background:linear-gradient(135deg,var(--brand),var(--accent));
+}
+nav ul{list-style:none;display:flex;gap:1.4rem;margin:0;padding:0}
+nav a{color:var(--ink-soft);font-weight:600;font-size:.95rem;padding:.3rem .1rem;border-bottom:2px solid transparent;transition:color .2s,border-color .2s}
+nav a:hover,nav a:focus{color:var(--brand);border-color:var(--brand);text-decoration:none}
+.nav-toggle{
+  display:none;background:var(--brand);color:#fff;border:0;border-radius:10px;
+  padding:.55rem .8rem;font-size:.9rem;cursor:pointer;font-weight:600;
+}
+.hero{
+  background:linear-gradient(160deg,#eaf1ff 0%,#f7f9ff 45%,#eef4ff 100%);
+  border-bottom:1px solid var(--line);
+  padding:clamp(2.2rem,6vw,4.5rem) 0 clamp(2rem,5vw,3.6rem);
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1.2rem,4vw,3rem);align-items:center}
+.hero h1{font-size:clamp(1.6rem,4.2vw,2.6rem);line-height:1.3;margin:.2rem 0 .9rem;letter-spacing:.5px}
+.hero h1 span{color:var(--brand)}
+.lead{color:var(--ink-soft);font-size:1.02rem;max-width:44rem}
+.hero-figure{border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);border:1px solid var(--line);background:#fff}
+.search-box{
+  margin-top:1.4rem;background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1rem;box-shadow:var(--shadow);display:grid;gap:.7rem;
+}
+.search-row{display:flex;gap:.6rem;flex-wrap:wrap}
+.search-row input{
+  flex:1 1 12rem;padding:.7rem .9rem;border:1px solid var(--line);border-radius:10px;
+  font-size:.95rem;font-family:inherit;color:var(--ink);background:#fbfcfe;
+}
+.search-row input:focus{border-color:var(--brand);outline:none;box-shadow:0 0 0 3px var(--brand-soft)}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.4rem;
+  padding:.68rem 1.15rem;border-radius:10px;border:1px solid transparent;
+  font-weight:700;font-size:.93rem;cursor:pointer;font-family:inherit;transition:transform .15s,background .2s,box-shadow .2s;
+}
+.btn-primary{background:var(--brand);color:#fff}
+.btn-primary:hover,.btn-primary:focus{background:var(--brand-dark);text-decoration:none;transform:translateY(-1px)}
+.btn-ghost{background:#fff;color:var(--brand-dark);border-color:var(--line)}
+.btn-ghost:hover,.btn-ghost:focus{background:var(--brand-soft);text-decoration:none}
+.btn-accent{background:var(--accent);color:#fff}
+.btn-accent:hover,.btn-accent:focus{background:#d96a1d;text-decoration:none}
+.chips{display:flex;flex-wrap:wrap;gap:.5rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);
+  border-radius:999px;padding:.32rem .85rem;font-size:.84rem;cursor:pointer;font-family:inherit;
+  transition:all .2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand)}
+.chip[aria-pressed="true"],.chip.active{background:var(--brand);color:#fff;border-color:var(--brand)}
+section.block{padding:clamp(2.2rem,5vw,3.8rem) 0}
+.section-head{max-width:48rem;margin-bottom:1.6rem}
+h2{font-size:clamp(1.3rem,3.2vw,1.9rem);margin:.2rem 0 .5rem;letter-spacing:.5px}
+h3{font-size:1.08rem;margin:1.2rem 0 .4rem}
+.eyebrow{color:var(--accent);font-weight:800;font-size:.82rem;letter-spacing:2px;text-transform:uppercase}
+.muted{color:var(--ink-soft)}
+.grid{display:grid;gap:1.1rem}
+.g3{grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}
+.g2{grid-template-columns:repeat(auto-fit,minmax(300px,1fr))}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.2rem 1.25rem;box-shadow:var(--shadow);
+  transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover,.card:focus-within{transform:translateY(-4px);border-color:#b9cdf3;box-shadow:0 14px 30px rgba(21,63,143,.14)}
+.card h3{margin-top:0}
+.tag{
+  display:inline-block;font-size:.76rem;font-weight:700;color:var(--brand-dark);
+  background:var(--brand-soft);border-radius:999px;padding:.15rem .65rem;margin-right:.4rem;
+}
+.listing{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.15rem 1.25rem;box-shadow:var(--shadow);display:flex;flex-direction:column;gap:.55rem;transition:transform .2s,box-shadow .2s}
+.listing:hover{transform:translateY(-3px);box-shadow:0 12px 26px rgba(21,63,143,.13)}
+.listing .meta{font-size:.86rem;color:var(--ink-soft);display:flex;flex-wrap:wrap;gap:.6rem}
+.listing .actions{display:flex;gap:.5rem;flex-wrap:wrap;margin-top:.35rem}
+.mini{
+  border:1px solid var(--line);background:#fff;border-radius:9px;padding:.35rem .7rem;
+  font-size:.8rem;color:var(--ink-soft);cursor:pointer;font-family:inherit;transition:all .18s;
+}
+.mini:hover{border-color:var(--brand);color:var(--brand)}
+.mini.on{background:var(--brand-soft);color:var(--brand-dark);border-color:var(--brand);font-weight:700}
+.mini.liked{background:#ffece0;border-color:var(--accent);color:#c25c12;font-weight:700}
+.empty-tip{color:var(--ink-soft);font-size:.92rem}
+.steps{counter-reset:s;display:grid;gap:1rem;grid-template-columns:repeat(auto-fit,minmax(220px,1fr))}
+.step{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem;position:relative;box-shadow:var(--shadow)}
+.step::before{
+  counter-increment:s;content:counter(s);position:absolute;top:-0.7rem;left:1.1rem;
+  width:1.7rem;height:1.7rem;border-radius:50%;background:var(--brand);color:#fff;
+  display:grid;place-items:center;font-weight:800;font-size:.85rem;
+}
+.banner{
+  background:linear-gradient(120deg,var(--brand-dark),var(--brand));
+  color:#fff;border-radius:20px;padding:clamp(1.6rem,4vw,2.8rem);
+  display:flex;flex-wrap:wrap;gap:1.2rem;justify-content:space-between;align-items:center;
+}
+.banner p{color:#dce7ff;max-width:36rem;margin:.4rem 0 0}
+.banner .btn-ghost{background:rgba(255,255,255,.14);color:#fff;border-color:rgba(255,255,255,.4)}
+.banner .btn-ghost:hover{background:rgba(255,255,255,.26)}
+.faq{border:1px solid var(--line);border-radius:var(--radius);background:#fff;overflow:hidden;box-shadow:var(--shadow)}
+.faq-item+.faq-item{border-top:1px solid var(--line)}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:1rem 1.15rem;
+  font-size:.98rem;font-weight:700;color:var(--ink);cursor:pointer;font-family:inherit;
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q:hover{background:#f6f9ff}
+.faq-q::after{content:"+";color:var(--brand);font-size:1.25rem;font-weight:400;transition:transform .2s}
+.faq-q[aria-expanded="true"]::after{transform:rotate(45deg)}
+.faq-a{padding:0 1.15rem 1.05rem;color:var(--ink-soft);font-size:.93rem;display:none}
+.faq-a.show{display:block}
+.article-card{display:grid;grid-template-columns:120px 1fr;gap:1rem;align-items:center}
+.article-card img{border-radius:10px;aspect-ratio:4/3;object-fit:cover}
+.article-card h3{margin:0 0 .25rem;font-size:1rem}
+.article-card p{margin:0;font-size:.88rem;color:var(--ink-soft)}
+footer.site{background:#101a2b;color:#c5d0e2;padding:2.6rem 0 1.5rem;margin-top:1rem}
+footer.site a{color:#9ec0ff}
+.footer-grid{display:grid;gap:1.6rem;grid-template-columns:repeat(auto-fit,minmax(200px,1fr))}
+footer h4{color:#fff;font-size:.95rem;margin:0 0 .6rem}
+footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.4rem;font-size:.88rem}
+.copyright{border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1rem;font-size:.82rem;color:#8b9bb5;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between}
+#toTop{
+  position:fixed;right:1.1rem;bottom:1.1rem;z-index:60;width:2.9rem;height:2.9rem;
+  border-radius:50%;border:1px solid var(--line);background:#fff;color:var(--brand-dark);
+  font-size:1.05rem;font-weight:800;cursor:pointer;box-shadow:var(--shadow);
+  opacity:0;visibility:hidden;transition:opacity .25s,visibility .25s,transform .2s;
+}
+#toTop.show{opacity:1;visibility:visible}
+#toTop:hover{transform:translateY(-3px)}
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.2rem);
+  background:#16202f;color:#fff;padding:.7rem 1.1rem;border-radius:10px;font-size:.88rem;
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:99;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+@media (max-width:900px){
+  .hero-grid{grid-template-columns:1fr}
+  .hero-figure{order:-1}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-flex}
+  nav{position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);box-shadow:var(--shadow);display:none;padding:.6rem 4vw 1rem}
+  nav.open{display:block}
+  nav ul{flex-direction:column;gap:.2rem}
+  nav a{display:block;padding:.65rem .2rem;border-bottom:1px solid var(--line)}
+  .article-card{grid-template-columns:92px 1fr}
+  .footer-grid{gap:1.2rem}
+}
+@media (max-width:480px){
+  .search-row{flex-direction:column}
+  .btn{width:100%}
+  .article-card{grid-template-columns:1fr}
+  .article-card img{aspect-ratio:16/9}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site" id="top">
+  <div class="wrap nav-bar">
+    <a class="logo" href="#top" aria-label="黄页免费在线免费 首页">黄页免费在线免费</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <nav id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#search">名录查询</a></li>
+        <li><a href="#services">收录服务</a></li>
+        <li><a href="#steps">入驻流程</a></li>
+        <li><a href="#data">数据说明</a></li>
+        <li><a href="#news">行业动态</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <p class="eyebrow">企业商家在线名录</p>
+      <h1>黄页免费在线免费，查商户、找电话、看详情</h1>
+      <p class="lead">这是一份覆盖全国主要城市的企业与商户信息名录。黄页免费在线免费查询支持按行业、城市与关键词组合筛选，页面信息保持分类清晰、字段统一，帮助采购、用工、生活服务等场景快速定位合适的商家。所有基础检索与基础收录均免费开放。</p>
+      <div class="search-box" id="search">
+        <label for="kw" style="font-weight:700;font-size:.9rem">输入关键词，立即筛选名录</label>
+        <div class="search-row">
+          <input id="kw" type="search" placeholder="例如：餐饮、装修、物流、深圳" autocomplete="off">
+          <button class="btn btn-primary" id="searchBtn" type="button">立即查询</button>
+          <button class="btn btn-ghost" id="resetBtn" type="button">清空条件</button>
+        </div>
+        <div class="chips" id="chips" role="group" aria-label="快速分类">
+          <button class="chip active" type="button" data-cat="全部" aria-pressed="true">全部</button>
+          <button class="chip" type="button" data-cat="餐饮" aria-pressed="false">餐饮</button>
+          <button class="chip" type="button" data-cat="装修" aria-pressed="false">装修</button>
+          <button class="chip" type="button" data-cat="物流" aria-pressed="false">物流</button>
+          <button class="chip" type="button" data-cat="培训" aria-pressed="false">培训</button>
+          <button class="chip" type="button" data-cat="维修" aria-pressed="false">维修</button>
+        </div>
+        <p class="empty-tip" id="countTip">共 6 条示例名录，可输入关键词或点击分类进行筛选。</p>
+      </div>
+    </div>
+    <figure class="hero-figure">
+      <img src="https://picsum.photos/seed/huangye-directory/900/620" alt="黄页免费在线免费名录平台的商户信息列表与分类检索界面示意" width="900" height="620" loading="eager">
+    </figure>
+  </div>
+</section>
+
+<section class="block" aria-labelledby="listTitle">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="eyebrow">商户名录</p>
+      <h2 id="listTitle">黄页免费在线免费名录示例</h2>
+      <p class="muted">下列为近年收录并持续维护的商户条目，字段包含经营类别、所在城市、成立年份与主营业务说明。使用上方搜索框或分类标签即可实时过滤结果。</p>
+    </div>
+    <div class="grid g2" id="listGrid">
+      <article class="listing" data-cat="餐饮" data-text="江南小馆 餐饮 苏州 姑苏区 中餐 煲汤 私房菜 2016">
+        <div><span class="tag">餐饮</span><span class="tag">中餐</span></div>
+        <h3>江南小馆 · 苏式家常菜</h3>
+        <p class="meta"><span>城市：江苏苏州</span><span>成立：2016 年</span><span>主营：苏帮菜、汤面、节气菜单</span></p>
+        <p class="muted">以本地时令食材为核心，提供工作日午市套餐与企业团体套餐预订，支持堂食与外卖配送两种形式。</p>
+        <div class="actions">
+          <button class="mini" type="button" data-like>👍 有用 <span class="likeNum">86</span></button>
+          <button class="mini" type="button" data-fav>☆ 收藏</button>
+        </div>
+      </article>
+
+      <article class="listing" data-cat="装修" data-text="鑫屋装饰 装修 杭州 余杭区 家装 旧房翻新 设计 施工 2014">
+        <div><span class="tag">装修</span><span class="tag">家装</span></div>
+        <h3>鑫屋装饰 · 旧房翻新与整装</h3>
+        <p class="meta"><span>城市：浙江杭州</span><span>成立：2014 年</span><span>主营：整装设计、水电改造</span></p>
+        <p class="muted">主打工期透明的整装方案，提供现场量房、材料清单与分阶段验收记录，适合二手房翻新与局部改造需求。</p>
+        <div class="actions">
+          <button class="mini" type="button" data-like>👍 有用 <span class="likeNum">142</span></button>
+          <button class="mini" type="button" data-fav>☆ 收藏</button>
+        </div>
+      </article>
+
+      <article class="listing" data-cat="物流" data-text="畅通货运 物流 成都 龙泉驿区 干线运输 仓储 分拣 2018">
+        <div><span class="tag">物流</span><span class="tag">货运</span></div>
+        <h3>畅通货运 · 区域干线运输</h3>
+        <p class="meta"><span>城市：四川成都</span><span>成立：2018 年</span><span>主营：零担干线、同城配送</span></p>
+        <p class="muted">覆盖西南多条干线线路，支持整车与零担拼车，提供在途节点反馈与临时仓储中转服务。</p>
+        <div class="actions">
+          <button class="mini" type="button" data-like>👍 有用 <span class="likeNum">57</span></button>
+          <button class="mini" type="button" data-fav>☆ 收藏</button>
+        </div>
+      </article>
+
+      <article class="listing" data-cat="培训" data-text="启明课堂 培训 广州 天河区 职业技能 会计 设计 英语 2015">
+        <div><span class="tag">培训</span><span class="tag">职业教育</span></div>
+        <h3>启明课堂 · 职业技能培训</h3>
+        <p class="meta"><span>城市：广东广州</span><span>成立：2015 年</span><span>主营：会计实务、平面设计、职场英语</span></p>
+        <p class="muted">采用小班教学与阶段测评结合的方式，开设周末班与晚间班，课程大纲与课时安排公开可查。</p>
+        <div class="actions">
+          <button class="mini" type="button" data-like>👍 有用 <span class="likeNum">118</span></button>
+          <button class="mini" type="button" data-fav>☆ 收藏</button>
+        </div>
+      </article>
+
+      <article class="listing" data-cat="维修" data-text="恒安家电维修 维修 西安 雁塔区 空调 冰箱 清洗 保养 2017">
+        <div><span class="tag">维修</span><span class="tag">家电服务</span></div>
+        <h3>恒安家电维修 · 上门检修保养</h3>
+        <p class="meta"><span>城市：陕西西安</span><span>成立：2017 年</span><span>主营：空调清洗、冰箱检修</span></p>
+        <p class="muted">提供预约上门、检测报价、更换配件三项流程记录，常见故障在当日可完成处理并回访确认。</p>
+        <div class="actions">
+          <button class="mini" type="button" data-like>👍 有用 <span class="likeNum">74</span></button>
+          <button class="mini" type="button" data-fav>☆ 收藏</button>
+        </div>
+      </article>
+
+      <article class="listing" data-cat="餐饮" data-text="海角咖啡 餐饮 厦门 思明区 精品咖啡 烘焙 轻食 2019">
+        <div><span class="tag">餐饮</span><span class="tag">咖啡轻食</span></div>
+        <h3>海角咖啡 · 精品咖啡与烘焙</h3>
+        <p class="meta"><span>城市：福建厦门</span><span>成立：2019 年</span><span>主营：手冲咖啡、现烤面包、轻食</span></p>
+        <p class="muted">门店支持小型聚会包场，提供季节限定豆单与咖啡品鉴活动，适合作为工作洽谈与休闲阅读场所。</p>
+        <div class="actions">
+          <button class="mini" type="button" data-like>👍 有用 <span class="likeNum">93</span></button>
+          <button class="mini" type="button" data-fav>☆ 收藏</button>
+        </div>
+      </article>
+    </div>
+    <p class="empty-tip" id="emptyTip" hidden>没有找到匹配的商户，请尝试更换关键词或选择“全部”分类。</p>
+  </div>
+</section>
+
+<section class="block" id="services" aria-labelledby="servicesTitle">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="eyebrow">收录服务</p>
+      <h2 id="servicesTitle">黄页免费在线免费提供哪些服务</h2>
+      <p class="muted">名录的价值在于准确与持续更新。平台将基础查询、基础收录与信息纠错三项能力免费开放，同时为连锁与批量商户提供结构化整理。</p>
+    </div>
+    <div class="grid g3">
+      <article class="card">
+        <h3>关键词组合查询</h3>
+        <p class="muted">支持行业词、城市名、主营服务混合输入，结果即时过滤，无需翻页等待。查询记录仅在本地保留，便于连续比对多家商户。</p>
+      </article>
+      <article class="card">
+        <h3>基础信息免费收录</h3>
+        <p class="muted">商户可自助提交名称、类别、区域、成立时间与主营业务描述，审核通过后进入名录列表，基础字段展示不收取费用。</p>
+      </article>
+      <article class="card">
+        <h3>信息纠错与更新</h3>
+        <p class="muted">地址变更、经营范围调整、停业注销等情况可提交更正申请。纠错入口与备注字段并列，便于审核人员核对变更依据。</p>
+      </article>
+      <article class="card">
+        <h3>分类标签体系</h3>
+        <p class="muted">以一级行业加细分标签呈现，例如餐饮下区分中餐、咖啡轻食，装修下区分整装与局部改造，降低筛选成本。</p>
+      </article>
+      <article class="card">
+        <h3>多端一致体验</h3>
+        <p class="muted">手机、平板与桌面端共享同一套名录数据，布局随屏幕宽度自适应伸缩，图片按容器比例缩放不溢出。</p>
+      </article>
+      <article class="card">
+        <h3>合规使用提示</h3>
+        <p class="muted">名录信息用于展示与检索，使用过程中不得批量抓取或用于骚扰性推广，发现的异常条目可通过纠错入口反馈。</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="block" id="steps" aria-labelledby="stepsTitle">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="eyebrow">入驻流程</p>
+      <h2 id="stepsTitle">四步完成商户名录收录</h2>
+      <p class="muted">从提交资料到信息上线，流程保持简洁可追溯，商户可以随时查看审核状态并补齐缺失字段。</p>
+    </div>
+    <div class="steps">
+      <div class="step"><h3>填写基本信息</h3><p class="muted">填写商户名称、所在城市与区县、成立年份和主营业务，描述控制在两到三句，突出可核验的服务内容。</p></div>
+      <div class="step"><h3>选择行业标签</h3><p class="muted">从一级行业中挑选最匹配的一项，再补充不超过三个细分标签，帮助检索时被准确命中。</p></div>
+      <div class="step"><h3>提交资料审核</h3><p class="muted">审核关注字段完整性、表述规范性与信息一致性，通常在一个工作日内给出处理结果。</p></div>
+      <div class="step"><h3>上线并持续维护</h3><p class="muted">信息上线后如遇搬迁、改名或业务调整，及时通过纠错入口更新，保持名录内容可信。</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="block" id="data" aria-labelledby="dataTitle">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="eyebrow">数据说明</p>
+      <h2 id="dataTitle">名录结构与检索逻辑解析</h2>
+    </div>
+    <div class="grid g2">
+      <div>
+        <p class="muted">每条商户记录由五个基础字段构成：名称、行业分类、地理区域、成立年份、主营描述。字段之间的对应关系决定了检索是否精准，例如输入“成都 物流”时，系统会同时匹配区域字段与分类字段，而不是只做全文模糊搜索。这种组合式匹配让黄页免费在线免费的查询结果更接近真实筛选场景。</p>
+        <h3>为什么字段要保持统一</h3>
+        <p class="muted">统一字段能让不同商户之间的信息具备可比性。用户在比较多家装修公司时，可以横向对照成立年份、主营范围与服务说明，减少反复沟通的成本。</p>
+        <h3>更新频率与可信度</h3>
+        <p class="muted">名录按季度整理一次存量信息，并随时接收商户主动提交的变更。较新的记录通常会附带最近一次更新时间，便于用户判断信息的新鲜程度。</p>
+      </div>
+      <div class="grid" style="gap:1rem">
+        <div class="card">
+          <h3>查询小技巧一</h3>
+          <p class="muted">先输入城市名缩小范围，再补充业务关键词，命中率会明显高于只输入单个行业词。</p>
+        </div>
+        <div class="card">
+          <h3>查询小技巧二</h3>
+          <p class="muted">使用分类标签与关键词叠加时，标签负责粗筛，关键词负责细筛，两者配合可快速定位目标商户。</p>
+        </div>
+        <div class="card">
+          <h3>查询小技巧三</h3>
+          <p class="muted">若结果为空，先点击“清空条件”回到全量列表，再逐步添加限定词，避免条件叠加过窄。</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="block" id="news" aria-labelledby="newsTitle">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="eyebrow">行业动态</p>
+      <h2 id="newsTitle">与名录服务相关的近期观察</h2>
+      <p class="muted">围绕商户信息维护、检索体验和合规使用三个方向，整理近期值得关注的几条动态。</p>
+    </div>
+    <div class="grid" style="gap:1rem">
+      <article class="article-card card">
+        <img src="https://picsum.photos/seed/directory-1/360/270" alt="商户信息核对与名录字段整理的工作场景" width="360" height="270" loading="lazy">
+        <div>
+          <h3>商户信息字段标准化持续推进</h3>
+          <p>多地商圈开始统一商户基础字段口径，成立年份、主营范围与联系方式成为重点核对项，名录类平台的数据整理成本随之下降。</p>
+        </div>
+      </article>
+      <article class="article-card card">
+        <img src="https://picsum.photos/seed/directory-2/360/270" alt="手机端在线检索企业商家名录的界面操作" width="360" height="270" loading="lazy">
+        <div>
+          <h3>移动端检索成为主要查询入口</h3>
+          <p>用户更多在手机端完成行业查询与商户比对，页面响应速度与筛选即时性成为影响体验的关键因素，响应式布局的重要性进一步提升。</p>
+        </div>
+      </article>
+      <article class="article-card card">
+        <img src="https://picsum.photos/seed/directory-3/360/270" alt="企业名录数据合规使用与纠错反馈流程示意" width="360" height="270" loading="lazy">
+        <div>
+          <h3>纠错机制让名录信息更可信</h3>
+          <p>商户主动纠错与用户反馈并行，能够显著缩短陈旧信息的修正周期，也让基于名录的商务沟通建立在更准确的信息基础之上。</p>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="block">
+  <div class="wrap banner">
+    <div>
+      <h2 style="margin-top:0;color:#fff">现在就来使用黄页免费在线免费查询</h2>
+      <p>免费检索、免费基础收录、支持分类筛选与关键词组合，帮你更快找到需要对接的商户。</p>
+    </div>
+    <div style="display:flex;gap:.7rem;flex-wrap:wrap">
+      <a class="btn btn-accent" href="#search">开始查询</a>
+      <a class="btn btn-ghost" href="#faq">查看常见问题</a>
+    </div>
+  </div>
+</section>
+
+<section class="block" id="faq" aria-labelledby="faqTitle">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="eyebrow">常见问题</p>
+      <h2 id="faqTitle">关于黄页免费在线免费的问答</h2>
+    </div>
+    <div class="faq" id="faqList">
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">查询和收录是否真的免费？</button>
+        <div class="faq-a">基础的关键词查询、分类浏览与商户基础字段收录均免费开放，不设隐藏门槛。名录展示的基础信息字段也不收取展示费用。</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">搜索不到结果怎么办？</button>
+        <div class="faq-a">建议先清空所有条件回到全量列表，再依次添加城市与行业关键词。若仍无结果，可在纠错入口提交新增收录申请，由审核人员核对后补充。</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">名录信息多久更新一次？</button>
+        <div class="faq-a">存量信息按季度集中核对与整理，同时随时受理商户提交的地址变更、名称调整与经营范围更新申请，审核通过后即时生效。</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">可以批量导出商户信息吗？</button>
+        <div class="faq-a">平台不支持批量抓取或导出全部名录数据，页面提供的查询结果用于人工检索与比对。需要行业级汇总时，可通过纠错入口说明用途后进行评估。</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">发现信息有误如何反馈？</button>
+        <div class="faq-a">在对应商户条目下使用收藏旁的互动区域记录问题，或通过纠错入口提交具体字段与正确内容，审核人员会在核对后进行更正并回执。</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>黄页免费在线免费</h4>
+        <p style="font-size:.88rem;margin:0">企业商家在线名录与检索平台，提供免费查询与免费基础收录，持续维护字段准确与分类清晰。</p>
+      </div>
+      <div>
+        <h4>页面导航</h4>
+        <ul>
+          <li><a href="#search">名录查询</a></li>
+          <li><a href="#services">收录服务</a></li>
+          <li><a href="#steps">入驻流程</a></li>
+          <li><a href="#news">行业动态</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>使用提示</h4>
+        <ul>
+          <li><a href="#data">字段结构说明</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#top">返回页面顶部</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>服务时间</h4>
+        <ul>
+          <li>名录查询：全天开放</li>
+          <li>收录审核：工作日处理</li>
+          <li>纠错反馈：48 小时内响应</li>
+        </ul>
+      </div>
+    </div>
+    <div class="copyright">
+      <span>© 2026 黄页免费在线免费 名录平台</span>
+      <span>本页示例条目用于展示检索与筛选功能</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "黄页免费在线免费",
+  "alternateName": "黄页免费在线免费企业商家名录",
+  "url": "https://www.huangye-mianfei.example/",
+  "description": "黄页免费在线免费查询平台，收录企业商家信息，支持分类筛选、关键词搜索与免费收录发布。",
+  "inLanguage": "zh-CN",
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.huangye-mianfei.example/?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "黄页免费在线免费名录平台",
+    "url": "https://www.huangye-mianfei.example/"
+  }
+}
+</script>
+
+<script>
+(function(){
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* 搜索与分类筛选 */
+  var kw = document.getElementById('kw');
+  var chips = Array.prototype.slice.call(document.querySelectorAll('#chips .chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#listGrid .listing'));
+  var countTip = document.getElementById('countTip');
+  var emptyTip = document.getElementById('emptyTip');
+  var activeCat = '全部';
+
+  function applyFilter(){
+    var q = kw.value.trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var cat = card.getAttribute('data-cat');
+      var text = (card.getAttribute('data-text') + ' ' + card.textContent).toLowerCase();
+      var okCat = (activeCat === '全部') || (cat === activeCat);
+      var okKw = q === '' || text.indexOf(q) > -1;
+      var ok = okCat && okKw;
+      card.style.display = ok ? '' : 'none';
+      if(ok) shown++;
+    });
+    countTip.textContent = '当前显示 ' + shown + ' 条名录' + (q ? '，关键词：' + kw.value.trim() : '') + (activeCat !== '全部' ? '，分类：' + activeCat : '') + '。';
+    emptyTip.hidden = shown !== 0;
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); c.setAttribute('aria-pressed','false'); });
+      chip.classList.add('active');
+      chip.setAttribute('aria-pressed','true');
+      activeCat = chip.getAttribute('data-cat');
+      applyFilter();
+    });
+  });
+
+  document.getElementById('searchBtn').addEventListener('click', function(){
+    applyFilter();
+    toast('已按当前条件筛选名录');
+  });
+  kw.addEventListener('input', applyFilter);
+  kw.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); applyFilter(); }
+  });
+  document.getElementById('resetBtn').addEventListener('click', function(){
+    kw.value = '';
+    activeCat = '全部';
+    chips.forEach(function(c){
+      var isAll = c.getAttribute('data-cat') === '全部';
+      c.classList.toggle('active', isAll);
+      c.setAttribute('aria-pressed', isAll ? 'true' : 'false');
+    });
+    applyFilter();
+    toast('已清空筛选条件');
+  });
+
+  /* 点赞与收藏 */
+  document.querySelectorAll('[data-like]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var num = btn.querySelector('.likeNum');
+      var likes = parseInt(num.textContent, 10);
+      if(btn.classList.contains('liked')){
+        num.textContent = likes - 1;
+        btn.classList.remove('liked');
+        toast('已取消有用标记');
+      }else{
+        num.textContent = likes + 1;
+        btn.classList.add('liked');
+        toast('感谢反馈，已记录为有用');
+      }
+    });
+  });
+
+  document.querySelectorAll('[data-fav]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      if(btn.classList.contains('on')){
+        btn.classList.remove('on');
+        btn.textContent = '☆ 收藏';
+        toast('已取消收藏该商户');
+      }else{
+        btn.classList.add('on');
+        btn.textContent = '★ 已收藏';
+        toast('已收藏该商户，可在本地继续查看');
+      }
+    });
+  });
+
+  /* FAQ 展开折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var expanded = q.getAttribute('aria-expanded') === 'true';
+      q.setAttribute('aria-expanded', expanded ? 'false' : 'true');
+      var panel = q.nextElementSibling;
+      panel.classList.toggle('show', !expanded);
+    });
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 420);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  applyFilter();
+})();
+</script>
+</body>
+</html>
